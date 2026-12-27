@@ -1,0 +1,3 @@
+league_shortcut,k_factor,home_advantage,home_goal_mean,away_goal_mean,elo_goal_scale,training_start_year,training_end_year
+bl1,10.0,50.0,1.6830065359477124,1.263616557734205,400.0,2016,2018
+bl2,6.25,40.0,1.514161220043573,1.2178649237472767,400.0,2016,2018

@@ -1,0 +1,976 @@
+VisitYear,VisitMode,Attraction,Visits,Points
+2013,Business,Malioboro Road,2,8
+2013,Business,Merapi Volcano,4,16
+2013,Business,Museum Malang Tempo Doeloe,1,5
+2013,Business,Nusa Dua Beach,4,15
+2013,Business,Ratu Boko Temple,2,7
+2013,Business,Sacred Monkey Forest Sanctuary,4,16
+2013,Business,Sanur Beach,3,13
+2013,Business,Tanah Lot Temple,1,5
+2013,Business,Ullen Sentalu Museum,3,15
+2013,Business,Uluwatu Temple,3,13
+2013,Business,Waterbom Bali,2,8
+2013,Business,Yogyakarta Palace,4,18
+2013,Couples,Jomblang Cave,1,5
+2013,Couples,Kuta Beach - Bali,3,7
+2013,Couples,Malioboro Road,17,63
+2013,Couples,Merapi Volcano,54,198
+2013,Couples,Mount Semeru Volcano,3,14
+2013,Couples,Nusa Dua Beach,47,193
+2013,Couples,Ramayana Ballet at Prambanan,10,41
+2013,Couples,Ratu Boko Temple,3,13
+2013,Couples,Sacred Monkey Forest Sanctuary,452,1860
+2013,Couples,Sanur Beach,107,421
+2013,Couples,Seminyak Beach,9,35
+2013,Couples,Sempu Island,3,11
+2013,Couples,Sewu Temple,7,31
+2013,Couples,Tanah Lot Temple,9,39
+2013,Couples,Tegalalang Rice Terrace,46,189
+2013,Couples,Tegenungan Waterfall,3,5
+2013,Couples,Ullen Sentalu Museum,14,52
+2013,Couples,Uluwatu Temple,94,363
+2013,Couples,Waterbom Bali,127,591
+2013,Couples,Yogyakarta Palace,26,79
+2013,Family,Balekambang Beach,1,4
+2013,Family,Kalibiru National Park,1,4
+2013,Family,Khayangan Reflexology & Massage,1,4
+2013,Family,Kuta Beach - Bali,3,5
+2013,Family,Malioboro Road,11,43
+2013,Family,Merapi Volcano,44,170
+2013,Family,Mount Semeru Volcano,2,10
+2013,Family,Museum Malang Tempo Doeloe,1,5
+2013,Family,Nusa Dua Beach,51,214
+2013,Family,Ramayana Ballet at Prambanan,5,23
+2013,Family,Ratu Boko Temple,5,18
+2013,Family,Sacred Monkey Forest Sanctuary,241,990
+2013,Family,Sanur Beach,74,288
+2013,Family,Seminyak Beach,7,26
+2013,Family,Sewu Temple,6,24
+2013,Family,Tanah Lot Temple,7,29
+2013,Family,Tegalalang Rice Terrace,17,73
+2013,Family,Tegenungan Waterfall,1,4
+2013,Family,Ullen Sentalu Museum,13,58
+2013,Family,Uluwatu Temple,57,236
+2013,Family,Waterbom Bali,456,2140
+2013,Family,Yogyakarta Palace,20,69
+2013,Friends,Balekambang Beach,1,3
+2013,Friends,Bromo Tengger Semeru National Park,3,14
+2013,Friends,Goa Cina Beach,1,5
+2013,Friends,Jomblang Cave,1,4
+2013,Friends,Khayangan Reflexology & Massage,1,5
+2013,Friends,Kuta Beach - Bali,5,12
+2013,Friends,Malioboro Road,13,49
+2013,Friends,Merapi Volcano,54,220
+2013,Friends,Mount Semeru Volcano,10,47
+2013,Friends,Museum Malang Tempo Doeloe,1,4
+2013,Friends,Nusa Dua Beach,16,63
+2013,Friends,Ramayana Ballet at Prambanan,7,27
+2013,Friends,Ratu Boko Temple,5,23
+2013,Friends,Sacred Monkey Forest Sanctuary,157,642
+2013,Friends,Sanur Beach,33,127
+2013,Friends,Seminyak Beach,4,15
+2013,Friends,Sempu Island,13,60
+2013,Friends,Sewu Temple,2,7
+2013,Friends,Tanah Lot Temple,4,14
+2013,Friends,Tegalalang Rice Terrace,21,92
+2013,Friends,Tegenungan Waterfall,1,4
+2013,Friends,Ullen Sentalu Museum,19,81
+2013,Friends,Uluwatu Temple,41,170
+2013,Friends,Waterbom Bali,123,567
+2013,Friends,Yogyakarta Palace,29,97
+2013,Solo,Kuta Beach - Bali,1,3
+2013,Solo,Malioboro Road,13,47
+2013,Solo,Merapi Volcano,14,60
+2013,Solo,Mount Semeru Volcano,1,5
+2013,Solo,Nusa Dua Beach,2,10
+2013,Solo,Ratu Boko Temple,2,10
+2013,Solo,Sacred Monkey Forest Sanctuary,111,443
+2013,Solo,Sanur Beach,15,54
+2013,Solo,Seminyak Beach,1,4
+2013,Solo,Sempu Island,1,3
+2013,Solo,Sewu Temple,3,12
+2013,Solo,Tanah Lot Temple,4,17
+2013,Solo,Tegalalang Rice Terrace,8,35
+2013,Solo,Tegenungan Waterfall,3,10
+2013,Solo,Ullen Sentalu Museum,5,21
+2013,Solo,Uluwatu Temple,16,66
+2013,Solo,Waterbom Bali,7,32
+2013,Solo,Yogyakarta Palace,12,37
+2014,Business,Bromo Tengger Semeru National Park,1,4
+2014,Business,Kuta Beach - Bali,1,3
+2014,Business,Malioboro Road,4,15
+2014,Business,Merapi Volcano,3,14
+2014,Business,Nusa Dua Beach,9,39
+2014,Business,Ratu Boko Temple,2,9
+2014,Business,Sacred Monkey Forest Sanctuary,7,29
+2014,Business,Seminyak Beach,2,8
+2014,Business,Tanah Lot Temple,2,8
+2014,Business,Tegalalang Rice Terrace,2,5
+2014,Business,Ullen Sentalu Museum,5,22
+2014,Business,Uluwatu Temple,7,33
+2014,Business,Waterbom Bali,6,27
+2014,Business,Yogyakarta Palace,1,3
+2014,Couples,Bromo Tengger Semeru National Park,8,38
+2014,Couples,Goa Cina Beach,1,4
+2014,Couples,Kuta Beach - Bali,16,34
+2014,Couples,Malioboro Road,23,82
+2014,Couples,Merapi Volcano,35,144
+2014,Couples,Mount Semeru Volcano,2,5
+2014,Couples,Museum Malang Tempo Doeloe,1,4
+2014,Couples,Nusa Dua Beach,89,373
+2014,Couples,Ramayana Ballet at Prambanan,15,68
+2014,Couples,Ratu Boko Temple,6,22
+2014,Couples,Sacred Monkey Forest Sanctuary,604,2494
+2014,Couples,Sanur Beach,56,212
+2014,Couples,Seminyak Beach,136,524
+2014,Couples,Sempu Island,1,4
+2014,Couples,Sewu Temple,5,24
+2014,Couples,Tanah Lot Temple,109,476
+2014,Couples,Tegalalang Rice Terrace,126,541
+2014,Couples,Tegenungan Waterfall,14,47
+2014,Couples,Ullen Sentalu Museum,18,76
+2014,Couples,Uluwatu Temple,193,799
+2014,Couples,Waterbom Bali,188,855
+2014,Couples,Yogyakarta Palace,23,76
+2014,Family,Balekambang Beach,2,9
+2014,Family,Bromo Tengger Semeru National Park,7,24
+2014,Family,Goa Cina Beach,3,12
+2014,Family,Jomblang Cave,2,9
+2014,Family,Kuta Beach - Bali,16,30
+2014,Family,Malioboro Road,22,77
+2014,Family,Merapi Volcano,44,180
+2014,Family,Mount Semeru Volcano,1,5
+2014,Family,Museum Malang Tempo Doeloe,3,11
+2014,Family,Nusa Dua Beach,59,238
+2014,Family,Ramayana Ballet at Prambanan,10,41
+2014,Family,Ratu Boko Temple,8,33
+2014,Family,Sacred Monkey Forest Sanctuary,363,1490
+2014,Family,Sanur Beach,41,153
+2014,Family,Seminyak Beach,52,207
+2014,Family,Sempu Island,2,9
+2014,Family,Sewu Temple,2,9
+2014,Family,Tanah Lot Temple,67,281
+2014,Family,Tegalalang Rice Terrace,75,318
+2014,Family,Tegenungan Waterfall,11,43
+2014,Family,Ullen Sentalu Museum,21,87
+2014,Family,Uluwatu Temple,111,455
+2014,Family,Waterbom Bali,614,2781
+2014,Family,Yogyakarta Palace,17,65
+2014,Friends,Balekambang Beach,1,4
+2014,Friends,Bromo Tengger Semeru National Park,21,95
+2014,Friends,Goa Cina Beach,1,3
+2014,Friends,Jomblang Cave,5,23
+2014,Friends,Kalibiru National Park,1,4
+2014,Friends,Kuta Beach - Bali,10,19
+2014,Friends,Malang City Square,1,3
+2014,Friends,Malioboro Road,25,97
+2014,Friends,Merapi Volcano,67,272
+2014,Friends,Mount Semeru Volcano,4,15
+2014,Friends,Museum Malang Tempo Doeloe,8,35
+2014,Friends,Nusa Dua Beach,33,136
+2014,Friends,Ramayana Ballet at Prambanan,12,49
+2014,Friends,Ratu Boko Temple,3,12
+2014,Friends,Sacred Monkey Forest Sanctuary,247,993
+2014,Friends,Sanur Beach,38,155
+2014,Friends,Seminyak Beach,54,199
+2014,Friends,Sempu Island,6,24
+2014,Friends,Sewu Temple,3,13
+2014,Friends,Tanah Lot Temple,62,262
+2014,Friends,Tegalalang Rice Terrace,63,264
+2014,Friends,Tegenungan Waterfall,5,20
+2014,Friends,Ullen Sentalu Museum,17,67
+2014,Friends,Uluwatu Temple,106,439
+2014,Friends,Waterbom Bali,199,932
+2014,Friends,Yogyakarta Palace,12,42
+2014,Solo,Balekambang Beach,1,3
+2014,Solo,Bromo Tengger Semeru National Park,2,10
+2014,Solo,Khayangan Reflexology & Massage,1,5
+2014,Solo,Kuta Beach - Bali,8,19
+2014,Solo,Malioboro Road,11,43
+2014,Solo,Merapi Volcano,23,92
+2014,Solo,Mount Semeru Volcano,2,10
+2014,Solo,Nusa Dua Beach,4,16
+2014,Solo,Ramayana Ballet at Prambanan,6,27
+2014,Solo,Ratu Boko Temple,5,21
+2014,Solo,Sacred Monkey Forest Sanctuary,124,513
+2014,Solo,Sanur Beach,12,51
+2014,Solo,Seminyak Beach,23,89
+2014,Solo,Sewu Temple,4,18
+2014,Solo,Tanah Lot Temple,15,66
+2014,Solo,Tegalalang Rice Terrace,40,165
+2014,Solo,Tegenungan Waterfall,2,7
+2014,Solo,Ullen Sentalu Museum,8,35
+2014,Solo,Uluwatu Temple,29,114
+2014,Solo,Waterbom Bali,8,37
+2014,Solo,Yogyakarta Palace,6,22
+2015,Business,Bromo Tengger Semeru National Park,4,19
+2015,Business,Goa Cina Beach,1,5
+2015,Business,Kuta Beach - Bali,1,2
+2015,Business,Malioboro Road,4,16
+2015,Business,Merapi Volcano,10,45
+2015,Business,Mount Semeru Volcano,2,10
+2015,Business,Nusa Dua Beach,8,37
+2015,Business,Ramayana Ballet at Prambanan,3,14
+2015,Business,Ratu Boko Temple,1,5
+2015,Business,Sacred Monkey Forest Sanctuary,10,43
+2015,Business,Sanur Beach,7,24
+2015,Business,Seminyak Beach,1,3
+2015,Business,Sewu Temple,1,5
+2015,Business,Tanah Lot Temple,11,47
+2015,Business,Tegalalang Rice Terrace,6,27
+2015,Business,Tegenungan Waterfall,1,5
+2015,Business,Ullen Sentalu Museum,4,16
+2015,Business,Uluwatu Temple,17,77
+2015,Business,Waterbom Bali,3,14
+2015,Business,Yogyakarta Palace,3,10
+2015,Couples,Balekambang Beach,2,6
+2015,Couples,Bromo Tengger Semeru National Park,17,72
+2015,Couples,Coban Rondo Waterfall,1,4
+2015,Couples,Goa Cina Beach,1,3
+2015,Couples,Jomblang Cave,7,32
+2015,Couples,Kalibiru National Park,2,7
+2015,Couples,Khayangan Reflexology & Massage,1,5
+2015,Couples,Kuta Beach - Bali,44,137
+2015,Couples,Malang City Square,3,11
+2015,Couples,Malioboro Road,40,149
+2015,Couples,Merapi Volcano,71,289
+2015,Couples,Mount Semeru Volcano,3,14
+2015,Couples,Museum Malang Tempo Doeloe,3,13
+2015,Couples,Nusa Dua Beach,135,595
+2015,Couples,Ramayana Ballet at Prambanan,14,63
+2015,Couples,Ratu Boko Temple,6,24
+2015,Couples,Sacred Monkey Forest Sanctuary,983,4169
+2015,Couples,Sanur Beach,204,787
+2015,Couples,Seminyak Beach,170,684
+2015,Couples,Sempu Island,1,5
+2015,Couples,Sewu Temple,13,54
+2015,Couples,Tanah Lot Temple,505,2138
+2015,Couples,Tegalalang Rice Terrace,342,1416
+2015,Couples,Tegenungan Waterfall,53,231
+2015,Couples,Ullen Sentalu Museum,29,120
+2015,Couples,Uluwatu Temple,453,1941
+2015,Couples,Water Castle (Tamansari),6,21
+2015,Couples,Waterbom Bali,199,927
+2015,Couples,Yogyakarta Palace,34,114
+2015,Family,Balekambang Beach,3,11
+2015,Family,Bromo Tengger Semeru National Park,23,107
+2015,Family,Coban Rondo Waterfall,3,13
+2015,Family,Goa Cina Beach,7,31
+2015,Family,Jomblang Cave,1,3
+2015,Family,Kalibiru National Park,4,12
+2015,Family,Kuta Beach - Bali,23,79
+2015,Family,Malang City Square,2,9
+2015,Family,Malioboro Road,29,105
+2015,Family,Merapi Volcano,54,220
+2015,Family,Mount Semeru Volcano,2,10
+2015,Family,Museum Malang Tempo Doeloe,4,16
+2015,Family,Nusa Dua Beach,104,447
+2015,Family,Ramayana Ballet at Prambanan,11,52
+2015,Family,Ratu Boko Temple,10,34
+2015,Family,Sacred Monkey Forest Sanctuary,553,2268
+2015,Family,Sanur Beach,118,474
+2015,Family,Seminyak Beach,84,338
+2015,Family,Sempu Island,3,13
+2015,Family,Sewu Temple,17,64
+2015,Family,Tanah Lot Temple,274,1172
+2015,Family,Tegalalang Rice Terrace,175,723
+2015,Family,Tegenungan Waterfall,19,69
+2015,Family,Ullen Sentalu Museum,42,175
+2015,Family,Uluwatu Temple,243,1036
+2015,Family,Water Castle (Tamansari),5,20
+2015,Family,Waterbom Bali,489,2259
+2015,Family,Yogyakarta Palace,21,79
+2015,Friends,Balekambang Beach,3,13
+2015,Friends,Bromo Tengger Semeru National Park,20,95
+2015,Friends,Coban Rondo Waterfall,3,11
+2015,Friends,Goa Cina Beach,9,41
+2015,Friends,Jomblang Cave,7,35
+2015,Friends,Kalibiru National Park,11,44
+2015,Friends,Kuta Beach - Bali,24,81
+2015,Friends,Malang City Square,4,16
+2015,Friends,Malioboro Road,47,172
+2015,Friends,Merapi Volcano,89,370
+2015,Friends,Mount Semeru Volcano,14,67
+2015,Friends,Museum Malang Tempo Doeloe,2,8
+2015,Friends,Nusa Dua Beach,50,218
+2015,Friends,Ramayana Ballet at Prambanan,20,86
+2015,Friends,Ratu Boko Temple,16,66
+2015,Friends,Sacred Monkey Forest Sanctuary,421,1777
+2015,Friends,Sanur Beach,91,378
+2015,Friends,Seminyak Beach,84,352
+2015,Friends,Sempu Island,5,19
+2015,Friends,Sewu Temple,8,29
+2015,Friends,Tanah Lot Temple,248,1063
+2015,Friends,Tegalalang Rice Terrace,184,782
+2015,Friends,Tegenungan Waterfall,24,103
+2015,Friends,Ullen Sentalu Museum,52,223
+2015,Friends,Uluwatu Temple,218,944
+2015,Friends,Water Castle (Tamansari),4,14
+2015,Friends,Waterbom Bali,158,715
+2015,Friends,Yogyakarta Palace,26,90
+2015,Solo,Balekambang Beach,1,5
+2015,Solo,Bromo Tengger Semeru National Park,7,29
+2015,Solo,Coban Rondo Waterfall,1,4
+2015,Solo,Goa Cina Beach,1,3
+2015,Solo,Jomblang Cave,3,13
+2015,Solo,Kalibiru National Park,3,12
+2015,Solo,Khayangan Reflexology & Massage,2,10
+2015,Solo,Kuta Beach - Bali,13,48
+2015,Solo,Malioboro Road,25,82
+2015,Solo,Merapi Volcano,40,160
+2015,Solo,Mount Semeru Volcano,2,9
+2015,Solo,Museum Malang Tempo Doeloe,1,3
+2015,Solo,Nusa Dua Beach,18,75
+2015,Solo,Ramayana Ballet at Prambanan,4,19
+2015,Solo,Ratu Boko Temple,5,23
+2015,Solo,Sacred Monkey Forest Sanctuary,197,804
+2015,Solo,Sanur Beach,39,154
+2015,Solo,Seminyak Beach,34,131
+2015,Solo,Sewu Temple,13,51
+2015,Solo,Tanah Lot Temple,77,338
+2015,Solo,Tegalalang Rice Terrace,96,408
+2015,Solo,Tegenungan Waterfall,12,51
+2015,Solo,Ullen Sentalu Museum,18,76
+2015,Solo,Uluwatu Temple,63,275
+2015,Solo,Waterbom Bali,25,114
+2015,Solo,Yogyakarta Palace,14,48
+2016,Business,Bromo Tengger Semeru National Park,1,3
+2016,Business,Coban Rondo Waterfall,1,2
+2016,Business,Jomblang Cave,2,9
+2016,Business,Kuta Beach - Bali,13,42
+2016,Business,Malioboro Road,8,34
+2016,Business,Merapi Volcano,12,54
+2016,Business,Nusa Dua Beach,23,105
+2016,Business,Ramayana Ballet at Prambanan,4,19
+2016,Business,Ratu Boko Temple,1,4
+2016,Business,Sacred Monkey Forest Sanctuary,11,51
+2016,Business,Sanur Beach,8,31
+2016,Business,Seminyak Beach,6,26
+2016,Business,Sewu Temple,1,5
+2016,Business,Tanah Lot Temple,5,22
+2016,Business,Tegalalang Rice Terrace,8,32
+2016,Business,Tegenungan Waterfall,5,22
+2016,Business,Ullen Sentalu Museum,7,27
+2016,Business,Uluwatu Temple,9,41
+2016,Business,Waterbom Bali,4,19
+2016,Business,Yogyakarta Palace,1,4
+2016,Couples,Balekambang Beach,2,7
+2016,Couples,Bromo Tengger Semeru National Park,12,53
+2016,Couples,Coban Rondo Waterfall,2,7
+2016,Couples,Goa Cina Beach,4,15
+2016,Couples,Jomblang Cave,10,45
+2016,Couples,Kalibiru National Park,2,10
+2016,Couples,Khayangan Reflexology & Massage,5,20
+2016,Couples,Kuta Beach - Bali,388,1395
+2016,Couples,Malang City Square,2,9
+2016,Couples,Malioboro Road,30,121
+2016,Couples,Merapi Volcano,74,295
+2016,Couples,Mount Semeru Volcano,1,5
+2016,Couples,Museum Malang Tempo Doeloe,1,1
+2016,Couples,Nusa Dua Beach,156,670
+2016,Couples,Ramayana Ballet at Prambanan,25,97
+2016,Couples,Ratu Boko Temple,7,29
+2016,Couples,Sacred Monkey Forest Sanctuary,1127,4917
+2016,Couples,Sanur Beach,339,1304
+2016,Couples,Seminyak Beach,390,1495
+2016,Couples,Sewu Temple,39,158
+2016,Couples,Tanah Lot Temple,369,1549
+2016,Couples,Tegalalang Rice Terrace,730,3006
+2016,Couples,Tegenungan Waterfall,244,973
+2016,Couples,Ullen Sentalu Museum,45,194
+2016,Couples,Uluwatu Temple,353,1503
+2016,Couples,Water Castle (Tamansari),42,151
+2016,Couples,Waterbom Bali,402,1869
+2016,Couples,Yogyakarta Palace,61,208
+2016,Family,Balekambang Beach,8,32
+2016,Family,Bromo Tengger Semeru National Park,20,90
+2016,Family,Coban Rondo Waterfall,8,32
+2016,Family,Goa Cina Beach,7,29
+2016,Family,Jomblang Cave,9,40
+2016,Family,Kalibiru National Park,13,53
+2016,Family,Khayangan Reflexology & Massage,1,4
+2016,Family,Kuta Beach - Bali,260,937
+2016,Family,Malang City Square,4,15
+2016,Family,Malioboro Road,39,159
+2016,Family,Merapi Volcano,101,416
+2016,Family,Mount Semeru Volcano,1,5
+2016,Family,Nusa Dua Beach,114,484
+2016,Family,Ramayana Ballet at Prambanan,8,34
+2016,Family,Ratu Boko Temple,14,60
+2016,Family,Sacred Monkey Forest Sanctuary,503,2153
+2016,Family,Sanur Beach,191,749
+2016,Family,Seminyak Beach,171,636
+2016,Family,Sempu Island,4,16
+2016,Family,Sewu Temple,21,92
+2016,Family,Tanah Lot Temple,201,856
+2016,Family,Tegalalang Rice Terrace,318,1295
+2016,Family,Tegenungan Waterfall,101,403
+2016,Family,Ullen Sentalu Museum,56,232
+2016,Family,Uluwatu Temple,210,895
+2016,Family,Water Castle (Tamansari),23,84
+2016,Family,Waterbom Bali,853,3976
+2016,Family,Yogyakarta Palace,34,124
+2016,Friends,Balekambang Beach,3,12
+2016,Friends,Bromo Tengger Semeru National Park,24,111
+2016,Friends,Coban Rondo Waterfall,6,21
+2016,Friends,Goa Cina Beach,7,26
+2016,Friends,Jomblang Cave,13,60
+2016,Friends,Kalibiru National Park,19,77
+2016,Friends,Khayangan Reflexology & Massage,1,5
+2016,Friends,Kuta Beach - Bali,214,775
+2016,Friends,Malang City Square,5,19
+2016,Friends,Malioboro Road,34,134
+2016,Friends,Merapi Volcano,147,618
+2016,Friends,Mount Semeru Volcano,7,34
+2016,Friends,Museum Malang Tempo Doeloe,1,5
+2016,Friends,Nusa Dua Beach,34,138
+2016,Friends,Ramayana Ballet at Prambanan,26,102
+2016,Friends,Ratu Boko Temple,18,72
+2016,Friends,Sacred Monkey Forest Sanctuary,395,1696
+2016,Friends,Sanur Beach,137,571
+2016,Friends,Seminyak Beach,147,571
+2016,Friends,Sempu Island,4,17
+2016,Friends,Sewu Temple,12,49
+2016,Friends,Tanah Lot Temple,182,773
+2016,Friends,Tegalalang Rice Terrace,322,1338
+2016,Friends,Tegenungan Waterfall,93,386
+2016,Friends,Ullen Sentalu Museum,88,381
+2016,Friends,Uluwatu Temple,183,806
+2016,Friends,Water Castle (Tamansari),41,161
+2016,Friends,Waterbom Bali,268,1234
+2016,Friends,Yogyakarta Palace,51,174
+2016,Solo,Balekambang Beach,1,5
+2016,Solo,Bromo Tengger Semeru National Park,6,28
+2016,Solo,Coban Rondo Waterfall,1,5
+2016,Solo,Jomblang Cave,6,24
+2016,Solo,Kalibiru National Park,4,18
+2016,Solo,Khayangan Reflexology & Massage,4,18
+2016,Solo,Kuta Beach - Bali,114,402
+2016,Solo,Malang City Square,10,33
+2016,Solo,Malioboro Road,15,60
+2016,Solo,Merapi Volcano,47,193
+2016,Solo,Mount Semeru Volcano,2,8
+2016,Solo,Museum Malang Tempo Doeloe,1,1
+2016,Solo,Nusa Dua Beach,23,100
+2016,Solo,Ramayana Ballet at Prambanan,11,42
+2016,Solo,Ratu Boko Temple,9,40
+2016,Solo,Sacred Monkey Forest Sanctuary,193,819
+2016,Solo,Sanur Beach,72,281
+2016,Solo,Seminyak Beach,60,226
+2016,Solo,Sewu Temple,12,48
+2016,Solo,Tanah Lot Temple,58,238
+2016,Solo,Tegalalang Rice Terrace,156,661
+2016,Solo,Tegenungan Waterfall,33,145
+2016,Solo,Ullen Sentalu Museum,34,132
+2016,Solo,Uluwatu Temple,54,236
+2016,Solo,Water Castle (Tamansari),18,70
+2016,Solo,Waterbom Bali,34,153
+2016,Solo,Yogyakarta Palace,27,99
+2017,Business,Balekambang Beach,1,5
+2017,Business,Bromo Tengger Semeru National Park,5,25
+2017,Business,Jodipan Colorful Village,1,5
+2017,Business,Jomblang Cave,1,5
+2017,Business,Kalibiru National Park,1,4
+2017,Business,Kuta Beach - Bali,11,45
+2017,Business,Malang City Square,2,6
+2017,Business,Malioboro Road,11,47
+2017,Business,Merapi Volcano,14,58
+2017,Business,Mount Semeru Volcano,1,5
+2017,Business,Nusa Dua Beach,8,34
+2017,Business,Ramayana Ballet at Prambanan,3,13
+2017,Business,Sacred Monkey Forest Sanctuary,5,22
+2017,Business,Sanur Beach,7,32
+2017,Business,Sewu Temple,2,7
+2017,Business,Tanah Lot Temple,5,18
+2017,Business,Tegalalang Rice Terrace,5,25
+2017,Business,Tegenungan Waterfall,2,10
+2017,Business,Ullen Sentalu Museum,8,37
+2017,Business,Uluwatu Temple,4,19
+2017,Business,Water Castle (Tamansari),1,5
+2017,Business,Waterbom Bali,2,9
+2017,Business,Yogyakarta Palace,5,20
+2017,Couples,Balekambang Beach,2,8
+2017,Couples,Bromo Tengger Semeru National Park,12,60
+2017,Couples,Coban Rondo Waterfall,1,5
+2017,Couples,Goa Cina Beach,1,4
+2017,Couples,Jodipan Colorful Village,1,4
+2017,Couples,Jomblang Cave,8,37
+2017,Couples,Kalibiru National Park,9,30
+2017,Couples,Khayangan Reflexology & Massage,1,5
+2017,Couples,Kuta Beach - Bali,365,1201
+2017,Couples,Malang City Square,1,2
+2017,Couples,Malioboro Road,59,226
+2017,Couples,Merapi Volcano,84,313
+2017,Couples,Mount Semeru Volcano,4,20
+2017,Couples,Nusa Dua Beach,217,922
+2017,Couples,Ramayana Ballet at Prambanan,28,114
+2017,Couples,Ratu Boko Temple,16,54
+2017,Couples,Sacred Monkey Forest Sanctuary,861,3755
+2017,Couples,Sanur Beach,255,1010
+2017,Couples,Seminyak Beach,298,1074
+2017,Couples,Sempu Island,2,9
+2017,Couples,Sewu Temple,29,120
+2017,Couples,Tanah Lot Temple,283,1167
+2017,Couples,Tegalalang Rice Terrace,378,1595
+2017,Couples,Tegenungan Waterfall,284,1106
+2017,Couples,Ullen Sentalu Museum,39,165
+2017,Couples,Uluwatu Temple,210,874
+2017,Couples,Water Castle (Tamansari),23,88
+2017,Couples,Waterbom Bali,158,743
+2017,Couples,Yogyakarta Palace,53,170
+2017,Family,Balekambang Beach,1,3
+2017,Family,Bromo Tengger Semeru National Park,27,118
+2017,Family,Coban Rondo Waterfall,6,23
+2017,Family,Goa Cina Beach,3,10
+2017,Family,Jodipan Colorful Village,3,7
+2017,Family,Jomblang Cave,1,3
+2017,Family,Kalibiru National Park,7,29
+2017,Family,Kuta Beach - Bali,210,726
+2017,Family,Malang City Square,7,25
+2017,Family,Malioboro Road,48,197
+2017,Family,Merapi Volcano,88,348
+2017,Family,Mount Semeru Volcano,1,4
+2017,Family,Nusa Dua Beach,160,712
+2017,Family,Ramayana Ballet at Prambanan,17,75
+2017,Family,Ratu Boko Temple,13,50
+2017,Family,Sacred Monkey Forest Sanctuary,380,1625
+2017,Family,Sanur Beach,147,596
+2017,Family,Seminyak Beach,131,478
+2017,Family,Sempu Island,1,5
+2017,Family,Sewu Temple,15,64
+2017,Family,Tanah Lot Temple,174,728
+2017,Family,Tegalalang Rice Terrace,164,677
+2017,Family,Tegenungan Waterfall,132,528
+2017,Family,Ullen Sentalu Museum,43,178
+2017,Family,Uluwatu Temple,121,498
+2017,Family,Water Castle (Tamansari),15,60
+2017,Family,Waterbom Bali,360,1683
+2017,Family,Yogyakarta Palace,29,105
+2017,Friends,Balekambang Beach,1,5
+2017,Friends,Bromo Tengger Semeru National Park,30,141
+2017,Friends,Coban Rondo Waterfall,8,32
+2017,Friends,Jodipan Colorful Village,3,13
+2017,Friends,Jomblang Cave,16,73
+2017,Friends,Kalibiru National Park,8,31
+2017,Friends,Khayangan Reflexology & Massage,1,5
+2017,Friends,Kuta Beach - Bali,179,633
+2017,Friends,Malang City Square,3,12
+2017,Friends,Malioboro Road,53,215
+2017,Friends,Merapi Volcano,89,343
+2017,Friends,Mount Semeru Volcano,7,35
+2017,Friends,Nusa Dua Beach,55,235
+2017,Friends,Ramayana Ballet at Prambanan,19,82
+2017,Friends,Ratu Boko Temple,4,12
+2017,Friends,Sacred Monkey Forest Sanctuary,341,1457
+2017,Friends,Sanur Beach,89,362
+2017,Friends,Seminyak Beach,137,510
+2017,Friends,Sempu Island,3,10
+2017,Friends,Sewu Temple,13,57
+2017,Friends,Tanah Lot Temple,133,540
+2017,Friends,Tegalalang Rice Terrace,156,655
+2017,Friends,Tegenungan Waterfall,125,493
+2017,Friends,Ullen Sentalu Museum,48,209
+2017,Friends,Uluwatu Temple,96,393
+2017,Friends,Water Castle (Tamansari),34,125
+2017,Friends,Waterbom Bali,82,380
+2017,Friends,Yogyakarta Palace,42,154
+2017,Solo,Balekambang Beach,1,5
+2017,Solo,Bromo Tengger Semeru National Park,11,52
+2017,Solo,Coban Rondo Waterfall,1,5
+2017,Solo,Jodipan Colorful Village,4,19
+2017,Solo,Jomblang Cave,3,15
+2017,Solo,Kalibiru National Park,2,8
+2017,Solo,Khayangan Reflexology & Massage,2,9
+2017,Solo,Kuta Beach - Bali,85,277
+2017,Solo,Malang City Square,5,17
+2017,Solo,Malioboro Road,49,190
+2017,Solo,Merapi Volcano,38,158
+2017,Solo,Mount Semeru Volcano,1,5
+2017,Solo,Museum Malang Tempo Doeloe,1,4
+2017,Solo,Nusa Dua Beach,18,79
+2017,Solo,Ramayana Ballet at Prambanan,17,64
+2017,Solo,Ratu Boko Temple,3,12
+2017,Solo,Sacred Monkey Forest Sanctuary,155,671
+2017,Solo,Sanur Beach,65,263
+2017,Solo,Seminyak Beach,41,150
+2017,Solo,Sewu Temple,7,26
+2017,Solo,Tanah Lot Temple,44,181
+2017,Solo,Tegalalang Rice Terrace,53,225
+2017,Solo,Tegenungan Waterfall,44,173
+2017,Solo,Ullen Sentalu Museum,16,65
+2017,Solo,Uluwatu Temple,40,162
+2017,Solo,Water Castle (Tamansari),8,33
+2017,Solo,Waterbom Bali,16,77
+2017,Solo,Yogyakarta Palace,12,44
+2018,Business,Bromo Tengger Semeru National Park,4,19
+2018,Business,Jomblang Cave,2,10
+2018,Business,Kuta Beach - Bali,7,22
+2018,Business,Malang City Square,1,4
+2018,Business,Malioboro Road,8,31
+2018,Business,Merapi Volcano,15,63
+2018,Business,Nusa Dua Beach,7,30
+2018,Business,Ramayana Ballet at Prambanan,4,20
+2018,Business,Ratu Boko Temple,1,5
+2018,Business,Sacred Monkey Forest Sanctuary,12,56
+2018,Business,Sanur Beach,2,9
+2018,Business,Seminyak Beach,4,18
+2018,Business,Tanah Lot Temple,1,5
+2018,Business,Tegalalang Rice Terrace,12,56
+2018,Business,Tegenungan Waterfall,4,17
+2018,Business,Ullen Sentalu Museum,3,14
+2018,Business,Uluwatu Temple,4,18
+2018,Business,Water Castle (Tamansari),1,4
+2018,Business,Waterbom Bali,1,4
+2018,Couples,Bromo Tengger Semeru National Park,10,45
+2018,Couples,Coban Rondo Waterfall,2,6
+2018,Couples,Jodipan Colorful Village,8,39
+2018,Couples,Jomblang Cave,7,31
+2018,Couples,Kalibiru National Park,2,3
+2018,Couples,Kuta Beach - Bali,188,598
+2018,Couples,Malang City Square,2,8
+2018,Couples,Malioboro Road,77,279
+2018,Couples,Merapi Volcano,49,198
+2018,Couples,Mount Semeru Volcano,3,14
+2018,Couples,Nusa Dua Beach,169,712
+2018,Couples,Ramayana Ballet at Prambanan,9,31
+2018,Couples,Ratu Boko Temple,7,19
+2018,Couples,Sacred Monkey Forest Sanctuary,1083,4683
+2018,Couples,Sanur Beach,219,830
+2018,Couples,Seminyak Beach,223,809
+2018,Couples,Sempu Island,1,5
+2018,Couples,Sewu Temple,13,59
+2018,Couples,Tanah Lot Temple,99,380
+2018,Couples,Tegalalang Rice Terrace,563,2352
+2018,Couples,Tegenungan Waterfall,254,979
+2018,Couples,Ullen Sentalu Museum,27,112
+2018,Couples,Uluwatu Temple,61,245
+2018,Couples,Water Castle (Tamansari),21,79
+2018,Couples,Waterbom Bali,14,69
+2018,Couples,Yogyakarta Palace,29,100
+2018,Family,Bromo Tengger Semeru National Park,16,79
+2018,Family,Coban Rondo Waterfall,2,9
+2018,Family,Goa Cina Beach,1,4
+2018,Family,Jodipan Colorful Village,3,12
+2018,Family,Jomblang Cave,4,18
+2018,Family,Kalibiru National Park,6,25
+2018,Family,Kuta Beach - Bali,108,366
+2018,Family,Malang City Square,3,12
+2018,Family,Malioboro Road,44,165
+2018,Family,Merapi Volcano,46,190
+2018,Family,Museum Malang Tempo Doeloe,1,5
+2018,Family,Nusa Dua Beach,122,487
+2018,Family,Ramayana Ballet at Prambanan,11,44
+2018,Family,Ratu Boko Temple,1,5
+2018,Family,Sacred Monkey Forest Sanctuary,503,2152
+2018,Family,Sanur Beach,122,486
+2018,Family,Seminyak Beach,120,442
+2018,Family,Sempu Island,2,8
+2018,Family,Sewu Temple,8,36
+2018,Family,Tanah Lot Temple,53,206
+2018,Family,Tegalalang Rice Terrace,243,980
+2018,Family,Tegenungan Waterfall,127,452
+2018,Family,Ullen Sentalu Museum,23,102
+2018,Family,Uluwatu Temple,34,135
+2018,Family,Water Castle (Tamansari),14,60
+2018,Family,Waterbom Bali,27,121
+2018,Family,Yogyakarta Palace,12,41
+2018,Friends,Bromo Tengger Semeru National Park,37,175
+2018,Friends,Coban Rondo Waterfall,2,9
+2018,Friends,Goa Cina Beach,1,4
+2018,Friends,Jodipan Colorful Village,1,4
+2018,Friends,Jomblang Cave,9,36
+2018,Friends,Kalibiru National Park,10,35
+2018,Friends,Khayangan Reflexology & Massage,2,10
+2018,Friends,Kuta Beach - Bali,80,245
+2018,Friends,Malang City Square,2,8
+2018,Friends,Malioboro Road,41,158
+2018,Friends,Merapi Volcano,66,289
+2018,Friends,Mount Semeru Volcano,6,29
+2018,Friends,Museum Malang Tempo Doeloe,1,5
+2018,Friends,Nusa Dua Beach,33,145
+2018,Friends,Ramayana Ballet at Prambanan,10,49
+2018,Friends,Ratu Boko Temple,6,22
+2018,Friends,Sacred Monkey Forest Sanctuary,405,1759
+2018,Friends,Sanur Beach,82,339
+2018,Friends,Seminyak Beach,76,295
+2018,Friends,Sempu Island,1,5
+2018,Friends,Sewu Temple,10,44
+2018,Friends,Tanah Lot Temple,40,168
+2018,Friends,Tegalalang Rice Terrace,232,983
+2018,Friends,Tegenungan Waterfall,132,494
+2018,Friends,Ullen Sentalu Museum,21,91
+2018,Friends,Uluwatu Temple,24,100
+2018,Friends,Water Castle (Tamansari),16,68
+2018,Friends,Waterbom Bali,11,49
+2018,Friends,Yogyakarta Palace,14,52
+2018,Solo,Bromo Tengger Semeru National Park,5,24
+2018,Solo,Coban Rondo Waterfall,2,7
+2018,Solo,Jodipan Colorful Village,3,10
+2018,Solo,Jomblang Cave,3,14
+2018,Solo,Kalibiru National Park,2,9
+2018,Solo,Kuta Beach - Bali,51,171
+2018,Solo,Malang City Square,1,3
+2018,Solo,Malioboro Road,29,115
+2018,Solo,Merapi Volcano,27,114
+2018,Solo,Nusa Dua Beach,14,61
+2018,Solo,Ramayana Ballet at Prambanan,4,19
+2018,Solo,Ratu Boko Temple,1,5
+2018,Solo,Sacred Monkey Forest Sanctuary,187,805
+2018,Solo,Sanur Beach,38,148
+2018,Solo,Seminyak Beach,34,121
+2018,Solo,Sewu Temple,4,17
+2018,Solo,Tanah Lot Temple,13,50
+2018,Solo,Tegalalang Rice Terrace,91,404
+2018,Solo,Tegenungan Waterfall,23,91
+2018,Solo,Ullen Sentalu Museum,9,37
+2018,Solo,Uluwatu Temple,10,41
+2018,Solo,Water Castle (Tamansari),11,38
+2018,Solo,Waterbom Bali,1,5
+2018,Solo,Yogyakarta Palace,14,57
+2019,Business,Bromo Tengger Semeru National Park,4,18
+2019,Business,Kuta Beach - Bali,1,5
+2019,Business,Malioboro Road,3,10
+2019,Business,Merapi Volcano,1,1
+2019,Business,Nusa Dua Beach,6,30
+2019,Business,Sacred Monkey Forest Sanctuary,4,20
+2019,Business,Sanur Beach,4,17
+2019,Business,Seminyak Beach,2,9
+2019,Business,Tanah Lot Temple,3,14
+2019,Business,Tegalalang Rice Terrace,6,24
+2019,Business,Tegenungan Waterfall,4,20
+2019,Business,Ullen Sentalu Museum,4,17
+2019,Business,Uluwatu Temple,2,10
+2019,Business,Waterbom Bali,2,10
+2019,Business,Yogyakarta Palace,1,4
+2019,Couples,Bromo Tengger Semeru National Park,10,50
+2019,Couples,Coban Rondo Waterfall,1,5
+2019,Couples,Goa Cina Beach,1,4
+2019,Couples,Jodipan Colorful Village,3,12
+2019,Couples,Jomblang Cave,4,20
+2019,Couples,Kalibiru National Park,1,1
+2019,Couples,Khayangan Reflexology & Massage,1,5
+2019,Couples,Kuta Beach - Bali,78,251
+2019,Couples,Malang City Square,2,5
+2019,Couples,Malioboro Road,33,110
+2019,Couples,Merapi Volcano,11,47
+2019,Couples,Nusa Dua Beach,97,429
+2019,Couples,Ramayana Ballet at Prambanan,6,22
+2019,Couples,Ratu Boko Temple,3,7
+2019,Couples,Sacred Monkey Forest Sanctuary,807,3563
+2019,Couples,Sanur Beach,147,605
+2019,Couples,Seminyak Beach,146,576
+2019,Couples,Sewu Temple,3,11
+2019,Couples,Tanah Lot Temple,40,171
+2019,Couples,Tegalalang Rice Terrace,461,1864
+2019,Couples,Tegenungan Waterfall,193,720
+2019,Couples,Ullen Sentalu Museum,9,34
+2019,Couples,Uluwatu Temple,52,213
+2019,Couples,Water Castle (Tamansari),10,37
+2019,Couples,Waterbom Bali,179,850
+2019,Couples,Yogyakarta Palace,12,43
+2019,Family,Bromo Tengger Semeru National Park,10,44
+2019,Family,Coban Rondo Waterfall,1,5
+2019,Family,Kalibiru National Park,1,4
+2019,Family,Kuta Beach - Bali,33,114
+2019,Family,Malang City Square,1,3
+2019,Family,Malioboro Road,22,89
+2019,Family,Merapi Volcano,22,80
+2019,Family,Nusa Dua Beach,86,377
+2019,Family,Ramayana Ballet at Prambanan,1,5
+2019,Family,Ratu Boko Temple,1,5
+2019,Family,Sacred Monkey Forest Sanctuary,330,1405
+2019,Family,Sanur Beach,49,218
+2019,Family,Seminyak Beach,67,245
+2019,Family,Sewu Temple,3,12
+2019,Family,Tanah Lot Temple,30,118
+2019,Family,Tegalalang Rice Terrace,167,693
+2019,Family,Tegenungan Waterfall,83,323
+2019,Family,Ullen Sentalu Museum,8,35
+2019,Family,Uluwatu Temple,33,135
+2019,Family,Water Castle (Tamansari),6,21
+2019,Family,Waterbom Bali,729,3424
+2019,Family,Yogyakarta Palace,10,33
+2019,Friends,Balekambang Beach,1,5
+2019,Friends,Bromo Tengger Semeru National Park,11,50
+2019,Friends,Coban Rondo Waterfall,2,9
+2019,Friends,Goa Cina Beach,1,4
+2019,Friends,Jodipan Colorful Village,5,21
+2019,Friends,Jomblang Cave,2,8
+2019,Friends,Kalibiru National Park,4,12
+2019,Friends,Khayangan Reflexology & Massage,1,4
+2019,Friends,Kuta Beach - Bali,29,109
+2019,Friends,Malioboro Road,15,59
+2019,Friends,Merapi Volcano,24,103
+2019,Friends,Nusa Dua Beach,19,83
+2019,Friends,Ramayana Ballet at Prambanan,3,13
+2019,Friends,Ratu Boko Temple,3,9
+2019,Friends,Sacred Monkey Forest Sanctuary,262,1173
+2019,Friends,Sanur Beach,40,167
+2019,Friends,Seminyak Beach,53,218
+2019,Friends,Sewu Temple,2,7
+2019,Friends,Tanah Lot Temple,27,114
+2019,Friends,Tegalalang Rice Terrace,185,771
+2019,Friends,Tegenungan Waterfall,76,290
+2019,Friends,Ullen Sentalu Museum,6,25
+2019,Friends,Uluwatu Temple,29,123
+2019,Friends,Water Castle (Tamansari),8,30
+2019,Friends,Waterbom Bali,100,467
+2019,Friends,Yogyakarta Palace,4,16
+2019,Solo,Bromo Tengger Semeru National Park,7,35
+2019,Solo,Coban Rondo Waterfall,1,4
+2019,Solo,Jodipan Colorful Village,5,25
+2019,Solo,Jomblang Cave,2,9
+2019,Solo,Kalibiru National Park,2,7
+2019,Solo,Khayangan Reflexology & Massage,3,14
+2019,Solo,Kuta Beach - Bali,11,39
+2019,Solo,Malang City Square,2,6
+2019,Solo,Malioboro Road,24,90
+2019,Solo,Merapi Volcano,4,15
+2019,Solo,Nusa Dua Beach,14,62
+2019,Solo,Ramayana Ballet at Prambanan,2,8
+2019,Solo,Ratu Boko Temple,1,4
+2019,Solo,Sacred Monkey Forest Sanctuary,138,595
+2019,Solo,Sanur Beach,39,164
+2019,Solo,Seminyak Beach,33,133
+2019,Solo,Tanah Lot Temple,13,56
+2019,Solo,Tegalalang Rice Terrace,90,369
+2019,Solo,Tegenungan Waterfall,24,85
+2019,Solo,Ullen Sentalu Museum,1,5
+2019,Solo,Uluwatu Temple,12,49
+2019,Solo,Water Castle (Tamansari),14,50
+2019,Solo,Waterbom Bali,10,49
+2019,Solo,Yogyakarta Palace,6,26
+2020,Business,Malioboro Road,1,5
+2020,Business,Tegenungan Waterfall,1,4
+2020,Couples,Goa Cina Beach,2,10
+2020,Couples,Kuta Beach - Bali,17,61
+2020,Couples,Malioboro Road,6,20
+2020,Couples,Merapi Volcano,2,8
+2020,Couples,Nusa Dua Beach,7,29
+2020,Couples,Sacred Monkey Forest Sanctuary,64,287
+2020,Couples,Sanur Beach,13,60
+2020,Couples,Seminyak Beach,14,52
+2020,Couples,Tanah Lot Temple,8,32
+2020,Couples,Tegalalang Rice Terrace,13,54
+2020,Couples,Tegenungan Waterfall,17,62
+2020,Couples,Ullen Sentalu Museum,3,11
+2020,Couples,Uluwatu Temple,7,32
+2020,Couples,Waterbom Bali,13,61
+2020,Family,Bromo Tengger Semeru National Park,1,5
+2020,Family,Kuta Beach - Bali,6,21
+2020,Family,Malioboro Road,4,13
+2020,Family,Merapi Volcano,2,9
+2020,Family,Nusa Dua Beach,1,5
+2020,Family,Ramayana Ballet at Prambanan,2,8
+2020,Family,Sacred Monkey Forest Sanctuary,30,136
+2020,Family,Sanur Beach,8,34
+2020,Family,Seminyak Beach,2,8
+2020,Family,Tanah Lot Temple,6,26
+2020,Family,Tegalalang Rice Terrace,2,6
+2020,Family,Tegenungan Waterfall,10,36
+2020,Family,Uluwatu Temple,5,20
+2020,Family,Waterbom Bali,91,422
+2020,Family,Yogyakarta Palace,3,10
+2020,Friends,Bromo Tengger Semeru National Park,2,10
+2020,Friends,Jodipan Colorful Village,2,9
+2020,Friends,Kuta Beach - Bali,10,35
+2020,Friends,Malioboro Road,2,8
+2020,Friends,Merapi Volcano,2,9
+2020,Friends,Sacred Monkey Forest Sanctuary,31,135
+2020,Friends,Sanur Beach,4,16
+2020,Friends,Seminyak Beach,7,31
+2020,Friends,Tanah Lot Temple,5,18
+2020,Friends,Tegalalang Rice Terrace,4,18
+2020,Friends,Tegenungan Waterfall,6,21
+2020,Friends,Uluwatu Temple,2,8
+2020,Friends,Water Castle (Tamansari),2,9
+2020,Friends,Waterbom Bali,12,52
+2020,Friends,Yogyakarta Palace,1,5
+2020,Solo,Kuta Beach - Bali,4,18
+2020,Solo,Malioboro Road,2,9
+2020,Solo,Nusa Dua Beach,1,4
+2020,Solo,Ramayana Ballet at Prambanan,1,4
+2020,Solo,Sacred Monkey Forest Sanctuary,16,70
+2020,Solo,Sanur Beach,3,14
+2020,Solo,Seminyak Beach,1,5
+2020,Solo,Tanah Lot Temple,1,5
+2020,Solo,Tegalalang Rice Terrace,2,9
+2020,Solo,Tegenungan Waterfall,1,5
+2020,Solo,Ullen Sentalu Museum,1,5
+2020,Solo,Water Castle (Tamansari),1,5
+2020,Solo,Waterbom Bali,2,9
+2020,Solo,Yogyakarta Palace,2,10
+2021,Couples,Malang City Square,1,3
+2021,Couples,Sacred Monkey Forest Sanctuary,3,14
+2021,Couples,Sanur Beach,2,8
+2021,Couples,Seminyak Beach,1,4
+2021,Couples,Tegalalang Rice Terrace,1,5
+2021,Couples,Tegenungan Waterfall,2,10
+2021,Couples,Ullen Sentalu Museum,1,5
+2021,Couples,Uluwatu Temple,1,5
+2021,Couples,Waterbom Bali,1,5
+2021,Family,Bromo Tengger Semeru National Park,1,5
+2021,Family,Kuta Beach - Bali,1,4
+2021,Family,Malioboro Road,1,3
+2021,Family,Merapi Volcano,1,4
+2021,Family,Tanah Lot Temple,1,4
+2021,Family,Tegalalang Rice Terrace,1,5
+2021,Family,Waterbom Bali,4,19
+2021,Friends,Sacred Monkey Forest Sanctuary,2,10
+2021,Friends,Sanur Beach,1,5
+2021,Friends,Seminyak Beach,2,9
+2021,Friends,Tanah Lot Temple,1,5
+2021,Friends,Tegalalang Rice Terrace,2,9
+2021,Friends,Tegenungan Waterfall,1,4
+2021,Solo,Sacred Monkey Forest Sanctuary,1,5
+2021,Solo,Uluwatu Temple,1,4
+2022,Business,Kuta Beach - Bali,1,5
+2022,Couples,Kuta Beach - Bali,1,3
+2022,Couples,Nusa Dua Beach,1,2
+2022,Couples,Ratu Boko Temple,2,8
+2022,Couples,Sacred Monkey Forest Sanctuary,25,108
+2022,Couples,Sanur Beach,3,10
+2022,Couples,Seminyak Beach,3,11
+2022,Couples,Sewu Temple,2,6
+2022,Couples,Tanah Lot Temple,3,14
+2022,Couples,Tegalalang Rice Terrace,10,40
+2022,Couples,Tegenungan Waterfall,8,33
+2022,Couples,Ullen Sentalu Museum,1,1
+2022,Couples,Uluwatu Temple,5,23
+2022,Couples,Waterbom Bali,2,8
+2022,Family,Bromo Tengger Semeru National Park,1,5
+2022,Family,Kuta Beach - Bali,5,16
+2022,Family,Malioboro Road,1,4
+2022,Family,Merapi Volcano,3,9
+2022,Family,Nusa Dua Beach,2,8
+2022,Family,Sacred Monkey Forest Sanctuary,10,37
+2022,Family,Sanur Beach,4,17
+2022,Family,Tanah Lot Temple,1,5
+2022,Family,Tegalalang Rice Terrace,3,9
+2022,Family,Tegenungan Waterfall,1,4
+2022,Family,Uluwatu Temple,1,5
+2022,Family,Waterbom Bali,96,471
+2022,Friends,Bromo Tengger Semeru National Park,1,5
+2022,Friends,Jodipan Colorful Village,1,5
+2022,Friends,Kuta Beach - Bali,1,3
+2022,Friends,Merapi Volcano,1,5
+2022,Friends,Mount Semeru Volcano,1,5
+2022,Friends,Sacred Monkey Forest Sanctuary,9,38
+2022,Friends,Sanur Beach,1,5
+2022,Friends,Seminyak Beach,1,5
+2022,Friends,Tanah Lot Temple,1,2
+2022,Friends,Tegalalang Rice Terrace,3,15
+2022,Friends,Tegenungan Waterfall,4,15
+2022,Friends,Ullen Sentalu Museum,1,5
+2022,Friends,Uluwatu Temple,1,5
+2022,Friends,Waterbom Bali,1,5
+2022,Friends,Yogyakarta Palace,2,9
+2022,Solo,Kuta Beach - Bali,2,8
+2022,Solo,Malioboro Road,1,3
+2022,Solo,Sacred Monkey Forest Sanctuary,2,8
+2022,Solo,Sanur Beach,1,3
+2022,Solo,Seminyak Beach,1,5
+2022,Solo,Tanah Lot Temple,3,13
+2022,Solo,Tegalalang Rice Terrace,3,10
+2022,Solo,Tegenungan Waterfall,1,2
+2022,Solo,Uluwatu Temple,1,5
